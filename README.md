@@ -87,10 +87,9 @@ uvicorn app.main:app --reload --port 8000
 ### 5. Frontend Setup & Launch
 
 ```bash
-cd frontend
+cd ../frontend
 npm install
 npm run dev
-```
 
 - **Dashboard URL:** `http://127.0.0.1:5173`
 
