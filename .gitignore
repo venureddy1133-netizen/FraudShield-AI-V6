@@ -1,0 +1,28 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local SQLite database & large dataset / trained artifacts
+backend/fraudshield.db
+backend/data/*.csv
+backend/models/*.joblib
+backend/models/*.json
+backend/reports/*.json
+backend/reports/*.png
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# macOS & VS Code
+.DS_Store
+.vscode/
+*.log
+.env
