@@ -6,6 +6,7 @@ An end-to-end machine learning, backend engineering, and interactive analytics p
 
 ---
 
+
 ## Architecture Overview
 
 ```mermaid
@@ -13,7 +14,7 @@ flowchart LR
     CSV["Kaggle creditcard.csv\n(284,807 tx · 0.172% fraud)"] --> DL["Data Loader & Validator\n(Schema, NaN, Duplicates)"]
     DL --> EDA["EDA Engine\n(Class, Time, Amount, Corr)"]
     DL --> SPLIT["Chronological Time Holdout\n(80% Early / 20% Future)"]
-    SPLIT --> PREP["Train-Only RobustScaler\n(Zero Data Leakage)"]
+    SPLIT --> PREP["Train-Only RobustScaler\n(Preprocessing Fit on Training Data)"]
     PREP --> TRAIN["Model Training + Stratified CV\n(Logistic Reg · Random Forest · XGBoost)"]
     TRAIN --> EVAL["PR-AUC / ROC-AUC / F1 / FPR / FNR\n& Model Selection"]
     TRAIN --> SHAP["Genuine SHAP Explainers\n(LinearExplainer & TreeExplainer)"]
@@ -23,6 +24,7 @@ flowchart LR
     API <--> DB["SQLite + SQLAlchemy\n(Transactions & Training Audit)"]
     UI["React + Vite + Tailwind\nRecharts + Framer Motion"] <--> API
 ```
+
 
 ---
 
