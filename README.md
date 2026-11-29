@@ -86,16 +86,17 @@ uvicorn app.main:app --reload --port 8000
 - **Swagger UI:** `http://127.0.0.1:8000/docs`
 - **ReDoc:** `http://127.0.0.1:8000/redoc`
 
+
 ### 5. Frontend Setup & Launch
 
 ```bash
 cd ../frontend
 npm install
 npm run dev
+```
 
 - **Dashboard URL:** `http://127.0.0.1:5173`
 
----
 
 ## Testing & Verification Commands
 
