@@ -122,12 +122,16 @@ After running `python -m app.ml.train` on `creditcard.csv`, record your generate
 
 ## Screenshots
 
-Save screenshots of your running local dashboard to `docs/screenshots/`:
-- `docs/screenshots/overview.png`
-- `docs/screenshots/fraud-analytics.png`
-- `docs/screenshots/model-comparison.png`
-- `docs/screenshots/transaction-analysis.png`
-- `docs/screenshots/model-insights.png`
+<img width="1440" height="900" alt="Screenshot 2026-11-28 at 10 33 14 PM" src="https://github.com/user-attachments/assets/6633c39e-93f8-44d9-91a1-ab4b10d8e1ea" />
+<img width="1440" height="900" alt="Screenshot 2026-11-28 at 10 33 50 PM" src="https://github.com/user-attachments/assets/1ccb3a92-ba1f-4327-9c5b-c23be3979079" />
+<img width="1440" height="900" alt="Screenshot 2026-11-28 at 10 34 25 PM" src="https://github.com/user-attachments/assets/6575fd96-a1d5-4834-9ace-d1062694a5e8" />
+<img width="1440" height="900" alt="Screenshot 2026-11-28 at 10 34 33 PM" src="https://github.com/user-attachments/assets/350e5e4a-2b7d-423c-b026-a9ce1f164ae8" />
+<img width="1440" height="900" alt="Screenshot 2026-11-28 at 10 34 57 PM" src="https://github.com/user-attachments/assets/6b30bfa8-5405-4390-90db-6cfe0690088f" />
+<img width="1440" height="900" alt="Screenshot 2026-11-28 at 10 35 15 PM" src="https://github.com/user-attachments/assets/e0735719-80d1-45a5-ae61-c1784c04c309" />
+
+
+
+
 
 ---
 
